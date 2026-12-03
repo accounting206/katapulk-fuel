@@ -1,0 +1,110 @@
+[ALTA] Documentos faltantes             HOU9224051A                  Falta: documentos, IMO/Hazmat
+[ALTA] Documentos faltantes             HOU9224272A                  Falta: documentos, IMO/Hazmat
+[ALTA] Documentos faltantes             HOU9224301A                  Falta: documentos, IMO/Hazmat
+[ALTA] Documentos faltantes             HOU9224335A                  Falta: documentos, IMO/Hazmat
+[ALTA] Documentos faltantes             HOU9224385A                  Falta: documentos, IMO/Hazmat
+[ALTA] Pago pendiente                   CAT40151531                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   9108913A                     Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   9124316A                     Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   9102656A                     Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   9095139A                     Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40157861                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40158432                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40160532                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   9124316B                     Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   9147387A                     Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40158416                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40166577                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   9131909B                     Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40226452                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   HOU9173966A                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   HOU9173953A                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40226474                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40226550                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40226378                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   HOU9184780A                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   HOU9184782A                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40249785002               Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   9196581A                     Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40283819                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   HOU9203946A                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40283820                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40289610                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40294805                  Booking en movimiento sin marcar como pagado
+[ALTA] Pago pendiente                   CAT40295243                  Booking en movimiento sin marcar como pagado
+[ALTA] Invoice nueva                    Crowley #0875851             $1,260.99
+[ALTA] Invoices con saldo               CCS (Crowley demurrage) (60) Saldo $59,550.00: #CLU242713E $100 (CAT40139440), #CLU242715E $100 (CAT40139440), #CLU242716E $100 (CAT40139440), #CLU242717E $100 (CAT40142607), #CLU243302E $100 (CAT40149200), #CLU243303E $100 (CAT40149200) … y 54 más
+[ALTA] Invoices con saldo               Crowley (5)                  Saldo $411,634.62: #1278 $198,869 (CAT40268984), #1288 $105,350 (CAT40233610), #1310 $105,350 (CAT40300634), #CLI26001404807 $1,360 (CAT40233611002), #0875851 $706
+[ALTA] Invoices con saldo               Port Consolidated (9)        Saldo $221,233.74: #4361849-3 $23,387, #4361849 $23,433, #4364284-3 $24,904 (CAT40160532), #4364284-1 $24,868 (CAT40160532), #4364284 $25,188 (CAT40160532), #4364284-4 $24,864 (CAT40160532) … y 3 más
+[ALTA] Invoices con saldo               Triton Energy (29)           Saldo $677,036.63: #2325 $21,960, #2323 $25,150, #2322 $25,149, #2324 $25,152, #2326 $26,368, #2327 $25,149 … y 23 más
+[ALTA] Invoices con saldo               Ushine Trucking (5)          Saldo $33,000.00: #FAC0017 $7,500, #FAC0025 $8,500, #FAC0026 $6,000, #FAC0027 $2,500, #FAC0028 $8,500
+[ALTA] Invoices con saldo               World Fuel (38)              Saldo $1,158,659.41: #1224906 $843 (CAT40226474), #1224908 $31,818 (CAT40226474), #1225462 $1,973 (CAT40226378), #1225466 $31,878, #1225473 $31,820, #1225476 $32,015 … y 32 más
+[MEDIA] Invoice provisional              NueFuel #KML3576R            $1,958,766.00 — depósito requerido $514,290.00; galones: 142,600 + 322,400 (no cuenta en saldos hasta la invoice final)
+[ALTA] Factura no coincide con pago     Crowley / CAT40262737        Facturado $38,795.00 vs pagado $38,295.00 → falta pagar $500.00
+[ALTA] Factura no coincide con pago     Crowley / CAT40262783        Facturado $19,245.00 vs pagado $23,075.80 → pagamos de más $3,830.80
+[ALTA] Factura no coincide con pago     Crowley / CAT40268984        Facturado $270,900.00 vs pagado $24,480.00 → falta pagar $246,420.00
+[ALTA] Factura no coincide con pago     World Fuel / CAT40160516     Facturado $110,037.12 vs pagado $73,243.46 → falta pagar $36,793.66
+[ALTA] Factura no coincide con pago     World Fuel / CAT40249823     Facturado $264,666.93 vs pagado $35,000.00 → falta pagar $229,666.93
+[ALTA] Factura no coincide con pago     World Fuel / CAT40262737     Facturado $344,264.57 vs pagado $81,919.53 → falta pagar $262,345.04
+[MEDIA] Pagado, falta invoice            Crowley / CAT40241825        Pagado $6,750.00, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Crowley / CAT40241826        Pagado $5,400.00, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Crowley / CAT40247421        Pagado $1,350.00, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Crowley / CAT40247426        Pagado $1,350.00, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Crowley / CAT40252791        Pagado $9,450.00, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Crowley / CAT40262784        Pagado $4,771.16, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Crowley / CAT40263690        Pagado $4,005.00, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Crowley / CAT40268986        Pagado $2,720.00, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Crowley / CAT40270958        Pagado $4,080.00, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            Port Consolidated / CAT40262783 + CAT40262784 Pagado $219,623.93, todavía no llegó la invoice
+[MEDIA] Pagado, falta invoice            World Fuel / CAT40226378 + CAT40226550 Pagado $30,000.00, todavía no llegó la invoice
+[ALTA] Pago con crédito disponible      Crowley wire 20              Pagado $29,260.00, aplicado $0.00, crédito $29,260.00
+[ALTA] Pago con crédito disponible      Crowley wire F0162580BAE501  Pagado $65,160.00, aplicado $57,540.00, crédito $7,620.00
+[ALTA] Pago con crédito disponible      Crowley wire F0162710C30401  Pagado $32,192.70, aplicado $25,392.70, crédito $6,800.00
+[ALTA] Pago con crédito disponible      Port Consolidated wire 31    Pagado $219,623.93, aplicado $216,977.61, crédito $2,646.32
+[ALTA] Pago con crédito disponible      Crowley wire 34              Pagado $4,596.96, aplicado $0.00, crédito $4,596.96
+[ALTA] ISO Tanks sin próximo booking    5 tanques                    SEGU8093246 DCIU0860253 DCIU0860314 DCIU0753131 SEGU8005271
+[MEDIA] Revisar: invoice                 2026-12-03                   Re: [EXTERNAL] Katapulk – Texas Fuel Tax Refund Claim – Invoice Reconciliation Inquiries (5 msgs)
+[MEDIA] Revisar: invoice                 2026-12-02                   Re: 9326132A Katapulk New/Additional Bookings Request to Ship from Miami - 10 ISO Tanks Un (2 msgs)
+[MEDIA] Revisar: invoice                 2026-12-02                   Re: KATAPULK MARKETPLACE LLC // BROKERAGE BILLING & CF7501 // RE: 0875851 // 0875852 // 08 (2 msgs)
+[MEDIA] Revisar: doc_problem             2026-12-02                   RE: CAT40297338 - INQUIRY FOR BOOKING ON HOLD (2 msgs)
+[MEDIA] Revisar: doc_problem, release    2026-12-02                   RE: Katapulk NEW Booking Requests - CAT40325458 (4 ISO tanks) and CAT40325473 (2 ISO tanks (5 msgs)
+[MEDIA] Revisar: doc_problem             2026-12-02                   RE: Quote request - inland transportation, live load at Costa Oil - 6 ISO tanks - CAT40325 (8 msgs)
+[MEDIA] Revisar: invoice                 2026-12-02                   Fwd: November 2026 Sublease Invoice
+[MEDIA] Revisar: doc_problem, release    2026-12-02                   RE: Katapulk NEW Booking Request - 2 ISO Tanks Diesel Fuel (Shipper Own Equipment) - Port  (4 msgs)
+[MEDIA] Revisar: invoice                 2026-12-02                   Re: 9326132A Katapulk New/Additional Bookings Request to Ship from Miami - 10 ISO Tanks Un (8 msgs)
+[MEDIA] Revisar: release                 2026-12-02                   RE: KATAPULK MARKETPLACE LLC // RELEASES // ETA 11/28/2026 - availability for pickup of 6  (4 msgs)
+[MEDIA] Revisar: release                 2026-12-02                   RE: KATAPULK MARKETPLACE LLC // RELEASES // ETA 11/28/2026 - SCAC for the 6 Katapulk tanks (2 msgs)
+[MEDIA] Revisar: doc_problem             2026-12-02                   Quote request - inland transportation, live load at Costa Oil - 6 ISO tanks - CAT40325473 
+[MEDIA] Revisar: invoice                 2026-12-02                   Costa Oil - CAT40319369 - can we continue loading the remaining tanks?
+[MEDIA] Revisar: doc_problem, release    2026-12-01                   Re: Katapulk NEW Booking Request - 4 ISO Tanks Diesel Fuel (Shipper Own Equipment) - Port  (3 msgs)
+[MEDIA] Revisar: invoice                 2026-12-01                   RE: Katapulk - 5 x 40' containers of 20 lb propane cylinders - Invoice 26-0030 PAID - URGE (2 msgs)
+[MEDIA] Revisar: release                 2026-12-01                   RE: KATAPULK MARKETPLACE LLC // RELEASES // ETA 11/24/2026 - release status of 6 diesel ta (2 msgs)
+[MEDIA] Revisar: doc_problem, release    2026-12-01                   RE: Updated quote - 6 ISO tanks red dyed diesel (ULSD) - loading next week - placards remi (2 msgs)
+[MEDIA] Revisar: doc_problem             2026-12-01                   RE: TROUBLE LANE 2090368/CAT40319369/TCLU9083513 HAZMAT (19 msgs)
+[MEDIA] Revisar: release                 2026-12-01                   RE:  KATAPULK MARKETPLACE LLC // RELEASES // ETA 11/28/2026
+[MEDIA] Revisar: release                 2026-12-01                   RE: Return the Equipment. - New booking request - 1 ISO tank TLLU9004699 - Diesel - Housto (2 msgs)
+[MEDIA] Revisar: doc_problem, release    2026-12-01                   RE: URGENT - CAT40319369 - placards must be changed on the loaded tanks (UN1202 diesel) (2 msgs)
+[MEDIA] Revisar: doc_problem, invoice, release 2026-12-01                   RE: KATAPULK - Northbound returns and open items - booking numbers, sailing confirmations  (7 msgs)
+[MEDIA] Revisar: doc_problem, invoice    2026-12-01                   RE: KATAPULK MARKETPLACE - QUETZAL CUB6129 (arrived 11/28) - (8 msgs)
+[MEDIA] Revisar: invoice, release        2026-12-01                   Updated quote - 6 ISO tanks red dyed diesel (ULSD) - loading next week
+[MEDIA] Revisar: release                 2026-12-01                   RE: [EXTERNAL] Katapulk - 700 IBC totes (35 x 40' containers) - Seaboard Houston bookings  (7 msgs)
+[MEDIA] Revisar: invoice                 2026-12-01                   Re: Katapulk - Request for 8 x 40' containers of 20 lb propane cylinders - Houston - loadi (4 msgs)
+[MEDIA] Revisar: doc_problem             2026-12-01                   RE: URGENT - CAT40319369 - NO driver has arrived at Costa Oil to load our 5 ISO tanks - an (7 msgs)
+[MEDIA] Revisar: invoice                 2026-12-01                   Re: ECOMNEXUS SOLUTIONS -F0163290EA4A01- 25,729 - CMCW (3 msgs)
+[MEDIA] Revisar: invoice                 2026-12-01                   RE: 9317661A
+[MEDIA] Revisar: doc_problem, invoice    2026-11-30                   Re: [EXTERNAL] Katapulk Marketplace LLC - Texas Fuel Tax Export Exception Application and  (4 msgs)
+[MEDIA] Revisar: doc_problem             2026-11-30                   RE: Return ISO Tanks - KATAPULK MARKETPLACE LLC - CUB6129 - CAT40307185, CAT40304123, CAT4 (4 msgs)
+[MEDIA] Revisar: doc_problem             2026-11-30                   RE: URGENT - CAT40319369 (5 ISO tanks diesel) must be on QUETZAL CUB6049S, not CUB6317 - p (5 msgs)
+[MEDIA] Revisar: release                 2026-11-30                   RE: RE:BK#9341358A,BK#9341369A, BK#9341379A Katapulk New Bookings Request to Ship - 35 x 4 (3 msgs)
+[MEDIA] Revisar: arrival_notice, doc_problem, invoice 2026-11-30                   RE: KATAPULK MARKETPLACE - QUETZAL CUB6129 (arrived 11/28) - 6 empty ISO tanks - import cl (2 msgs)
+[MEDIA] Revisar: invoice, release        2026-11-30                   RE: [EXTERNAL] Katapulk - 10 World Fuel ISO tanks released for pick-up at PEV (DENEB CUB60 (3 msgs)
+[MEDIA] Revisar: invoice, payment_request 2026-11-30                   Iso diesel Pagado
+[MEDIA] Revisar: release                 2026-11-30                   World Fuel ISO tanks at Crowley Port Everglades - 16 released + 3 on CAT40318447 - please  (2 msgs)
+[MEDIA] Revisar: invoice                 2026-11-30                   Re: KATAPULK MARKETPLACE - ETA 11/24/26 - BROKERAGE BILLING & CF7501 - BL CLAMCWPN26201875 (2 msgs)
+[MEDIA] Revisar: doc_problem             2026-11-30                   CAT40319369 - 5 ISO tanks diesel UN1202 - signed IMO re-sent (hazmat approved Nov 27) - lo
+[MEDIA] Revisar: arrival_notice, release 2026-11-27                   Fwd: Arrival Notice:  AN-325529 for QUETZAL/CUB6129 - ETA: 11/28/2026
+[MEDIA] Revisar: doc_problem             2026-11-27                   RE: HAZMAT - Booking CAT40319369 - 5 ISO tanks Diesel Fuel UN1202 - QUETZAL CUB6049 - IMO  (2 msgs)
+[MEDIA] Revisar: invoice                 2026-11-27                   RE: Return the Equipment – TLLU9004699 (4 msgs)
+[MEDIA] Revisar: doc_problem, release    2026-11-27                   Fwd: Non-Negotiables Bill Of Lading: CWPN26201445-CAT40307185 | CUB6129 | SHP: EMSERPET | 
+[MEDIA] Revisar: invoice                 2026-11-27                   Katapulk - CAT40319369 - 5 ISO tanks diesel - filling start time and daily capacity (Crowl
+[MEDIA] Revisar: invoice                 2026-11-27                   Fwd: BOOKING RECAP CONFIRMATION REQUEST KATAPULK CAT40318510 / CAT40318447 / CAT40319369
